@@ -115,4 +115,4 @@ GPL-3.0-only. Copied upstream licenses and notices are retained. See `LICENSE`.
 
 ## AI assistance
 
-This code was developed with AI assistance and requires normal review and tests.
+Overnet is a human-led project developed extensively using AI agents. This code requires normal review and tests.
